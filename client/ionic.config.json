@@ -1,0 +1,7 @@
+{
+  "name": "cheatsheet-client",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
